@@ -1,0 +1,19 @@
+.input {
+  height: 30px;
+  border: 1px solid #e1e1e1;
+  border-radius: 3px;
+  padding-inline: 5px;
+}
+.input:focus-visible {
+  outline: 1px solid #d7d7d7;
+}
+
+.inputWrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
